@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>pakshimoul hazi shisho mia high school</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+    }
+    header {
+        background: #004080;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+    nav {
+        background: #003060;
+        display: flex;
+        justify-content: center;
+    }
+    nav a {
+        color: white;
+        padding: 14px 20px;
+        text-decoration: none;
+        display: block;
+    }
+    nav a:hover {
+        background: #0050A0;
+    }
+    .container {
+        padding: 20px;
+        max-width: 1000px;
+        margin: auto;
+        background: white;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .section {
+        margin-bottom: 40px;
+    }
+    h2 {
+        color: #004080;
+    }
+    footer {
+        text-align: center;
+        background: #003060;
+        color: white;
+        padding: 15px;
+        position: fixed;
+        width: 100%;
+        bottom: 0;
+    }
+    img{
+        float:left;
+        margin-left:565px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Pakshimoul hazi shisho mia high school</h1>
+    <p>Learning Today, Leading Tomorrow</p>
+</header>
+
+<nav>
+    <a href="#about">About Us</a>
+    <a href="#admissions">Admissions</a>
+    <a href="#events">Events</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+    <div id="about" class="section">
+        <h2>About Us</h2>
+        <p>Green Valley High School is dedicated to providing quality education and fostering an environment of growth and development for our students.</p>
+    </div>
+
+    <div id="admissions" class="section">
+        <h2>Admissions</h2>
+        <p>We welcome new students every academic year. Our admissions process is designed to be transparent and fair.</p>
+    </div>
+    <div id="almost" class="sectyin">
+        <h2>About of our school</h2>
+        <p>We think your son or daughter addmissions our school. then your son and daoughter biright their future and accoure many knowledge. So we think our school is the best school of brahmonbaria at saril. there 
+        are many student and teacher 's.</p>
+    <img src = "https://scontent.fdac24-5.fna.fbcdn.net/v/t39.30808-1/454738852_3848472752143448_5682660641512332775_n.jpg?stp=c0.0.250.250a_dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeFZABgITWCF7ss7lL0BTUowyADzJFfARyfIAPMkV8BHJ3hMp-McbBsM_vAMoVm1nUi7yTZ3CM-UmLpjIhX0wazZ&_nc_ohc=2aV9lNQ1jEcQ7kNvwFNjDrq&_nc_oc=AdlKJQotxrzSa6jhluz14t2LFyCdyy2nS0nTHlgruqtpn4a5O2wh5nHRKMQY0eh-IkQ&_nc_zt=24&_nc_ht=scontent.fdac24-5.fna&_nc_gid=fNY6NnJqQUhfP9vMrfaSxQ&oh=00_AfUq_RfeSD2MQlHTw_FywulTo9hZJ1Pl2lwWwqSb4Vkerw&oe=68A1E324" alt="sojol s">
+
+    <div id="events" class="section">
+        <h2>Upcoming Events</h2>
+        <ul>
+            <li>Annual Sports Day – September 15</li>
+            <li>Science Fair – October 10</li>
+            <li>Parent-Teacher Meeting – November 5</li>
+        </ul>
+    </div>
+
+    <div id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>Email: mdniloymiya405@gmail.com</p> 
+        <P>Phone:+8801727415410</P>
+    
+    </div>
+</div>
+
+
+
+
+</body>
+</html>
